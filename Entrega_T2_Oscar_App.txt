@@ -1,0 +1,20 @@
+DS151 - Desenvolvimento para Dispositivos Móveis
+Trabalho T2 - Oscar App
+
+Integrantes:
+1. Caio Yuzo GRR20221088
+2. Leiticia Eugênio dos Santos GRR20243657
+3. Leon Virgilio Gomes Trindade GRR20242718
+4. Vinycius Hartmann Boçon GRR20231030
+
+Repositório no GitHub:
+https://github.com/vinyyyB/OscarApp
+
+Como rodar o Sistema Central (backend):
+cd oscar-backend
+npm install
+npm run seed
+npm start
+(porta 3000; no emulador o app acessa http://10.0.2.2:3000/)
+
+Usuários de teste (senha 1234): ana e bruno (nunca usados), carla e diego (já logaram, sem voto), eduarda (voto já confirmado).

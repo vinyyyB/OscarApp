@@ -1,0 +1,17 @@
+{
+  "name": "oscar-backend",
+  "version": "1.0.0",
+  "description": "Sistema Central do Oscar App (DS151)",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2"
+  }
+}
